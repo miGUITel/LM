@@ -37,8 +37,10 @@
 #grid-boxes { background: #edf2f5; }
 #grid-boxes > div {
   display: grid;
-  place-items: center;
+  place-items: safe center center;
   min-width: 0;
+  overflow: auto;
+  overflow-wrap: anywhere;
   padding: 8px;
   border: 1px solid #658292;
   background: #dce9f8;
@@ -85,6 +87,7 @@
   <ol class="instructions">
     <li>Añade una quinta caja y observa la fila nueva. Comprueba que se añade un <code>&lt;div&gt;</code> al HTML.</li>
     <li>Cambia a «Dos declaradas» y quita cajas hasta dejar dos. Observa qué sitio sigue reservado para la segunda fila.</li>
+    <li>Elige las columnas fijas de <code>120px</code>, añade cajas hasta tener ocho y cambia la altura de las filas automáticas a «Según el contenido». Compara la tercera fila, de texto corto, con la cuarta, de texto largo.</li>
     <li>Compara <code>120px 120px</code> con <code>1fr 1fr</code> al estrechar y ensanchar la ventana. Prueba también una columna fija y otra flexible.</li>
   </ol>
   <form class="controls">
@@ -97,8 +100,14 @@
     </label>
     <label>Filas
       <select id="track-rows">
-        <option value="auto">Solo automáticas · 96px</option>
+        <option value="auto">Solo automáticas</option>
         <option value="explicit">Dos declaradas · 64px</option>
+      </select>
+    </label>
+    <label>Altura de las filas automáticas
+      <select id="track-auto-height">
+        <option value="fixed">96 px</option>
+        <option value="content">Según el contenido</option>
       </select>
     </label>
     <div class="grid-box-actions">
@@ -110,7 +119,7 @@
     <div id="grid-boxes" aria-label="Cuadrícula de prueba"></div>
   </div>
   <output id="grid-track-count" class="readout" aria-live="polite"></output>
-  <p class="note"><code>grid-template-rows</code> reserva espacio para las filas declaradas, incluso si quedan vacías. <code>grid-auto-rows</code> da tamaño a las filas que Grid crea al colocar las cajas. Cada caja es un hijo directo del contenedor.</p>
+  <p class="note"><code>grid-template-rows</code> reserva espacio para las filas declaradas, incluso si quedan vacías. <code>grid-auto-rows</code> da tamaño a las filas que Grid crea al colocar las cajas. Con «Según el contenido», esa declaración se omite y la altura de cada fila automática se ajusta al contenido. Cada caja es un hijo directo del contenedor.</p>
   <div class="split grid-track-code">
     <div>
       <h3>HTML del contenedor</h3>
@@ -200,7 +209,9 @@ const maxBoxes = 12;
 
 function makeGridBox(number) {
   const box = document.createElement('div');
-  box.textContent = 'Caja ' + number;
+  box.textContent = number === 7 || number === 8
+    ? 'Caja con mucho contenido para ver que la altura ahora depende del contenido'
+    : 'Caja ' + number;
   return box;
 }
 
@@ -216,7 +227,8 @@ function renderTrackSizes() {
   const autoRows = Math.max(0, Math.ceil(boxCount / columnCount) - explicitRows);
   const rules = ['  display: grid;', '  grid-template-columns: ' + columns + ';'];
   if (explicitRows) rules.push('  grid-template-rows: repeat(2, 64px);');
-  rules.push('  grid-auto-rows: 96px;', '  gap: 12px;');
+  if (G.value('track-auto-height') === 'fixed') rules.push('  grid-auto-rows: 96px;');
+  rules.push('  gap: 12px;');
   const css = ['#grid-boxes {', ...rules, '}'].join('\n');
   const boxMarkup = Array.from(boxGrid.children, box => '  ' + box.outerHTML);
 
