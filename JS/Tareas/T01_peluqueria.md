@@ -1,19 +1,15 @@
-# Tarea 1 · Primeros programas y duración de la cita
+# Tarea 1 · Primeros programas en JavaScript
 
-La peluquería organiza las citas en bloques de 15 minutos. En esta tarea escribirás la función que, más adelante, calculará la duración de una cita en la web.
+Elige **dos ejercicios de cada uno de los tres conjuntos** del [banco de ejercicios de JavaScript](https://miguitel.github.io/LM/JS/ejerciciosPracticar.html). Entregarás seis en total.
 
-## Enunciado
+1. Entrada y salida de datos.
+2. Condicionales, operadores y bucles.
+3. Funciones.
 
-Entrega **seis ejercicios**, dos por cada conjunto. Para las elecciones libres, consulta el [banco de ejercicios](https://miguitel.github.io/LM/JS/ejerciciosPracticar.html). Escribe el código en VS Code y ejecútalo abriendo el HTML en el navegador.
+Escribe el código en VS Code. Enlaza el archivo JavaScript desde un HTML básico y ábrelo en Firefox para ejecutar el programa. Al ejecutar cada ejercicio debe verse cuál se está resolviendo. Utiliza comentarios en el archivo `.js` para explicar qué haces en cada parte.
 
-1. Del conjunto de entrada y salida, elige dos ejercicios.
-2. Del conjunto de condicionales, operadores y bucles, elige dos ejercicios.
-3. Del conjunto de funciones, haz el ejercicio **Duración de la cita** que aparece a continuación y uno del banco a tu elección.
-
-### Duración de la cita
-
-Escribe una función `calcularDuracion(bloques)` que reciba el número de bloques y devuelva los minutos de la cita. Pide el número de bloques al usuario y muestra en la consola la duración que devuelve la función. Comprueba qué ocurre con cero bloques y con tres bloques. Los resultados esperados son 0 y 45 minutos, respectivamente.
+**Referencia de clase.** En la presentación de la UT4, **JavaScript en la web**, la diapositiva 2 sitúa estos ejercicios y la 4 muestra la ficha de la peluquería que construiremos después.
 
 ## Qué debes entregar
 
-Entrega los archivos HTML y JS que necesites para ejecutar los seis ejercicios, sin comprimir. Nombra los archivos según el ejercicio. Al ejecutar cada script, debe mostrarse qué ejercicio se está resolviendo. Incluye comentarios en los archivos JS para explicar qué hace cada parte del programa.
+Entrega los archivos HTML y JS necesarios, sin comprimir. Nombra los archivos según el ejercicio que resuelven.

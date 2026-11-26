@@ -1,23 +1,23 @@
-# Tarea 4 · Revisa la cita y personaliza un panel
+# Tarea 4 · Elige el color del pelo
 
-## 1. Estados de la cita
+Añade un selector de color a la ficha de la tarea 3. El cliente ya ha elegido el **estilo** y el **largo**. Ahora podrá escoger un tono de la lista o introducir uno propio. El resultado se verá en una **muestra de color junto a la foto**.
 
-En la ficha **Prepara tu cita**, conserva el acabado elegido y los bloques de 15 minutos. Adapta el ejemplo de [avisos con estados visuales](https://miguitel.github.io/LM/JS/DOM/4/index.html) para que el aviso y el panel que contiene los botones cambien de aspecto de forma coherente.
+**Referencia de clase.** En la presentación de la UT4, **JavaScript en la web**, la diapositiva 4 muestra la ficha completa y la 7 ilustra la opción **Otro color…**.
 
-| Estado | Cuándo se muestra | Qué verá el usuario |
-| --- | --- | --- |
-| Normal | Al abrir la ficha y al editar el acabado o la duración. | Un aviso que indica que la cita está en preparación. |
-| Destacado | Al pulsar **Revisar cita** con uno o más bloques. | El acabado elegido y un aviso con la duración actual de la propuesta. |
-| Error | Al pulsar **Revisar cita** con cero bloques. | Un aviso que pide añadir algún bloque antes de revisar la cita. |
+![Ficha del corte bob con largo 3 de 5. La opción Otro color muestra un tono castaño cobrizo para rgb(120, 72, 48).](imagenes/tarea-4-color.png)
 
-Aplica los estados mediante **clases CSS** y `classList`. El fondo del panel y el aspecto del aviso deben reflejar el mismo estado. Evita duplicar reglas CSS.
+## Qué debe hacer el selector
 
-## 2. Color RGB
+1. Ofrece los tonos **Negro**, **Castaño** y **Rubio**. Al elegir uno, cambia el fondo de la muestra mediante **clases CSS** que aplicarás desde JavaScript con `classList`.
+2. Incluye **Otro color…**. Al elegirlo, pide al usuario un color en formato `rgb(r, g, b)` y aplícalo a la misma muestra mediante un **estilo en línea desde JavaScript**. Puedes probar con `rgb(120, 72, 48)`.
+3. Comprueba esta secuencia: elige **Rubio**, introduce un RGB en **Otro color…** y vuelve a elegir **Negro**. La muestra debe reflejar siempre la última elección. Durante la prueba se mantienen la foto, el estilo y el largo elegidos.
 
-Crea una página nueva, **Personalizar aspecto**, accesible desde la ficha. Incluye un panel de muestra y un botón. Al pulsarlo, pide al usuario un color en formato `rgb(r, g, b)` y aplícalo al fondo del panel mediante un **estilo en línea desde JavaScript**.
+Puedes consultar el [ejemplo de cambios de aspecto de los apuntes](https://miguitel.github.io/LM/JS/DOM/4/index.html).
 
 ## Qué debes entregar
 
-La ficha actualizada, la página **Personalizar aspecto** y los archivos JS, CSS y recursos necesarios para probar ambas partes.
+Entrega la ficha integrada en el catálogo, el JS, el CSS y los recursos locales necesarios para probar las dos formas de elegir color.
 
-**Qué se evalúa.** Usar `classList` para representar los tres estados en la ficha y aplicar al panel de muestra el color introducido por el usuario.
+**Qué se evalúa.** Que apliques clases CSS para los tonos de la lista y un estilo en línea para el RGB, y que se pueda alternar entre ambos en la misma ficha.
+
+([Enunciado del año pasado](T04_original.md))
