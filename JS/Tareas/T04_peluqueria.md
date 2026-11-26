@@ -18,6 +18,22 @@ Puedes consultar el [ejemplo de cambios de aspecto de los apuntes](https://migui
 
 Entrega la ficha integrada en el catálogo, el JS, el CSS y los recursos locales necesarios para probar las dos formas de elegir color.
 
+Para acreditar el trabajo en pareja, indicad en la entrega de Aula Virtual los nombres de ambos integrantes y el enlace al historial de commits. Para acreditar la publicación, incluye la URL de GitHub Pages donde se pueda probar esta tarea.
+
 **Qué se evalúa.** Que apliques clases CSS para los tonos de la lista y un estilo en línea para el RGB, y que se pueda alternar entre ambos en la misma ficha.
+
+## Rúbrica de evaluación
+
+| Calificación | Criterio |
+|---|---|
+| 0 | No se ha entregado la tarea. |
+| 3 | La mayoría de los requisitos quedan sin resolver o presentan errores importantes. |
+| 6 | Se cumple la mayoría de los requisitos, aunque quedan errores u omisiones. |
+| 8 | La tarea funciona y cumple correctamente todos los requisitos del enunciado. |
+
+**A partir del 8** puedes sumar dos puntos independientes. Con uno alcanzas el **9** y con ambos, el **10**.
+
+- **+1 por trabajo en pareja.** Los dos integrantes habéis contribuido a esta tarea y en el historial se pueden identificar commits de ambos con cambios en ella.
+- **+1 por publicación en GitHub Pages.** Desde el enlace publicado se puede probar tanto los tonos de la lista como el color RGB en la ficha.
 
 ([Enunciado del año pasado](T04_original.md))

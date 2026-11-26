@@ -12,4 +12,14 @@ Escribe el código en VS Code. Enlaza el archivo JavaScript desde un HTML básic
 
 ## Qué debes entregar
 
-Entrega los archivos HTML y JS necesarios, sin comprimir. Nombra los archivos según el ejercicio que resuelven.
+La entrega es individual. Entrega los archivos HTML y JS necesarios, sin comprimir. Nombra los archivos según el ejercicio que resuelven.
+
+## Rúbrica de evaluación
+
+| Calificación | Criterio |
+|---|---|
+| 0 | No se ha entregado la tarea. |
+| 3 | La mayoría de los ejercicios quedan sin resolver o contienen errores importantes al aplicar los conceptos de JavaScript. |
+| 6 | La mayoría de los ejercicios están bien resueltos, aunque quedan errores u omisiones. |
+| 9 | Los seis ejercicios cumplen todos los requisitos y los comentarios explican con claridad el código. |
+| 10 | Además de cumplir el nivel de 9, incorporas una aportación propia y pertinente. Por ejemplo, pruebas un caso especial y explicas en un comentario por qué esperas ese resultado. |
