@@ -16,17 +16,17 @@ Pide a los alumnos que creen `index.html` y `app.js`, y copien este código para
 let nombre = prompt("¿Cómo te llamas?");
 let edad = prompt("¿Cuántos años tienes?");
 
-console.log("Hola, " + nombre);
-console.log("Tienes " + edad + " años");
+console.log("Nombre introducido:", nombre);
+console.log("Edad introducida:", edad);
 console.log("Tipo de dato de edad:", typeof edad);
 
 edad = Number(edad);
-console.log("Edad convertida a número:", edad, "→ tipo:", typeof edad);
+console.log("Resultado de Number():", edad, "→ tipo:", typeof edad);
 ```
 
 **Objetivos guiados:**
 
-* Ver que `prompt()` devuelve texto.
+* Prueba a escribir `0`, aceptar el campo vacío y cancelar cuando se pide la edad. La respuesta original es `"0"`, `""` y `null`, respectivamente. Las tres dan `0` al aplicar `Number()`.
 * Usar `Number()` para convertir.
 * Observar el resultado en la consola.
 
@@ -86,6 +86,8 @@ Prueba a asignar distintos tipos a la misma variable (número, texto, booleano).
 ---
 
 ## ⭐ **Prueba guiada (copiar y ejecutar)**
+
+Para esta prueba, escribe una nota entre 0 y 10 y pulsa Aceptar.
 
 ```javascript
 let nota = Number(prompt("Introduce tu nota (0-10):"));
@@ -178,6 +180,8 @@ Muestra el color elegido o un mensaje de error si introduce otra cosa.
 ---
 
 ## ⭐ **Prueba guiada (copiar y ejecutar)**
+
+Para esta prueba, escribe un nombre y pulsa Aceptar.
 
 ```javascript
 function saludar(nombre) {

@@ -71,11 +71,9 @@ Este tipo ayuda a clasificar casos según distintos rangos. Se parecen a las dec
 El siguiente código **no es una buena práctica** porque encadena varios condicionales innecesarios:
 
 ```javascript
-if (hasPizza != true) {
-    if (hasPizza != false) {
-        if (hasPizza == undefined) {
-            openFridge();
-        }
+if (hasPizza !== true) {
+    if (hasPizza !== false) {
+        openFridge();
     } else {
         orderPizza();
     }
@@ -110,7 +108,7 @@ eat();
 ### ¿Por qué es mejor?
 
 * Cada caso está **bien delimitado**.
-* No hay condicionales redundantes del tipo `!= true` o `!= false`.
+* No hay condicionales redundantes del tipo `!== true` o `!== false`.
 * Es más fácil detectar valores inesperados.
 * El código **cuenta una historia lógica y comprensible**, algo fundamental cuando trabajas en equipo.
 
