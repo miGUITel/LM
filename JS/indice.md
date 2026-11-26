@@ -2,6 +2,8 @@
 # JS Como lenguaje de programación
 
 
+* [Cómo escribir JS: Hola Mundo Web](./1INTRO/hola.md)
+
 ## **0. LO QUE HAY QUE SABER**
 * [1.3 Características](1INTRO/1.3caract.md)
 * [2.1 Variables](2CONCEPTOS/2.1variables.md)
@@ -20,11 +22,9 @@
 
 **Índice completo de contenidos**
 
-* [Cómo escribir JS: Hola Mundo Web](./1INTRO/hola.md)
-
 ## **1. INTRO**
 
-* [1.1 Instalación](1INTRO/1.1instala.md)
+* [1.1 Instalación de Node.js (opcional)](1INTRO/1.1instala.md)
 * [1.2 Historia](1INTRO/1.2historia.md)
 * [1.3 Características](1INTRO/1.3caract.md)
 

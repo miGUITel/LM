@@ -21,19 +21,19 @@ Apuntes, ejemplos y ampliaciones de Lenguaje de Marcas
 
 [Asociar CSS a XML](./03/asociar_CCS-XML/Asociar_CSSaXML_directamente.md)
 
-# UT JS
+# UT04 · JavaScript
 
 [Apuntes](./JS/indice.md)
 
 
 
-# UT4
+# UT05 · XML y JSON
 
 [Apuntes](./04/LM0400_indice.md)
 
 [Asociar CSS a XML](./03/asociar_CCS-XML/Asociar_CSSaXML_directamente.md)
 
-# UT5
+# UT06 · Transformaciones XML
 
 [Guía XPath](./05/LM05xpathEjemploClase.md)
 
@@ -41,7 +41,7 @@ Apuntes, ejemplos y ampliaciones de Lenguaje de Marcas
 
 [Guía Xsl](./05/LM05xsltGuion.md)
 
-# UT6
+# UT07 · XQuery
 
 [Guía XQuery](./06/LM0601_introBaseX.md)
 
