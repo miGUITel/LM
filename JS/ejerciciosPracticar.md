@@ -1,7 +1,5 @@
 [JS](./indice.md)
 
-# =====================================================
-
 # **CONJUNTO 1 – Hasta Entrada/Salida (E/S)**
 
 *(Variables, sintaxis, tipos de datos, tipado dinámico, prompt/console.log)*
@@ -77,7 +75,6 @@ Prueba a asignar distintos tipos a la misma variable (número, texto, booleano).
 
 ---
 
-# =====================================================
 
 # **CONJUNTO 2 – Con condicionales, operadores y bucles**
 
@@ -171,7 +168,6 @@ Muestra el color elegido o un mensaje de error si introduce otra cosa.
 
 ---
 
-# =====================================================
 
 # **CONJUNTO 3 – Tras introducir funciones**
 
