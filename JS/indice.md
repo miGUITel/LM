@@ -67,7 +67,8 @@
 * [Introducción](5WEB/1intro.md)
 * [Interfaces de navegador / Web API](5WEB/2interfaces.md)
 * [Pruebas en el navegador](5WEB/3pruebas.md)
-* [Eventos (explicación)](5WEB/4eventos.md)
+* [Eventos: guía paso a paso](5WEB/4eventos.md)
+* [Eventos: laboratorio interactivo](5WEB/4eventos.html)
 * [Ejercicio guiado](5WEB/ejercicio.html)
 
 ---

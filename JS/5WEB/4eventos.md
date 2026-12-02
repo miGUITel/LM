@@ -1,6 +1,12 @@
+---
+permalink: /JS/5WEB/guia-eventos.html
+---
+
 [JS](../indice.md)
 
 # Guía de práctica: Eventos básicos del DOM en la consola del navegador
+
+Puedes probar el comportamiento de los botones en el [laboratorio de eventos](./4eventos.html). Para programarlos tú, empieza con el HTML del apartado 0.
 
 ## 0. Preparación
 

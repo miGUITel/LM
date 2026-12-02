@@ -77,7 +77,13 @@ console.log("Fuera:", i); // ❌ Error
 
 ## **4. Ámbito de módulo**
 
-En JavaScript moderno (ES Modules), cada archivo `.js` es un **módulo**, y las variables definidas en él **no son globales**, sino locales al módulo.
+**Ampliación.** En el `index.html` habitual de la unidad, `<script src="app.js"></script>` carga un **script clásico**. Para probar `import` y `export` en el navegador, guarda `index.html`, `app.js` y `util.js` en la misma carpeta. Sustituye la etiqueta del script en ese HTML por esta:
+
+```html
+<script type="module" src="app.js"></script>
+```
+
+Abre `index.html` con **Live Server** en VS Code para servir los archivos por HTTP. El navegador tratará `app.js` y el archivo que importe como **módulos**. Cada módulo tiene su propio ámbito.
 
 ```javascript
 // archivo: util.js
@@ -96,6 +102,8 @@ import { incrementar } from "./util.js";
 console.log(incrementar());
 ```
 
+Al abrir la consola de Firefox verás `1`. La función importada puede modificar `contador` porque está definida en `util.js`, donde se declaró esa variable.
+
 **Ventaja:**
 Los módulos aíslan su contenido, evitando conflictos entre archivos. Dos módulos distintos pueden tener variables llamadas igual sin molestarse entre ellas.
 
@@ -108,7 +116,7 @@ Los módulos aíslan su contenido, evitando conflictos entre archivos. Dos módu
 | **Global**     | Fuera de funciones/módulos        | Todo el programa                         |
 | **Función**    | Dentro de una función             | Solo esa función                         |
 | **Bloque**     | Dentro de `{ }` con `let`/`const` | Solo ese bloque                          |
-| **Módulo**     | Cada archivo `.js`                | Solo dentro del archivo (salvo `export`) |
+| **Módulo**     | Archivo cargado como módulo       | El módulo y, para lo exportado, quien lo importe |
 
 ---
 
